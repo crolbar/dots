@@ -30,7 +30,7 @@ MouseArea {
             return null;
         }
 
-        if (icon.includes("?path=") && !icon.includes("steam")) {
+        if (icon.includes("?path=") && !icon.includes("steam") && !icon.includes("sink")) {
             const [name, path] = icon.split("?path=");
             icon = Qt.resolvedUrl(`${path}/${name.slice(name.lastIndexOf("/") + 1)}`);
         }

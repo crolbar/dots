@@ -51,6 +51,7 @@
 
     leftwm-flake.url = "github:crolbar/leftwm-flake";
     ristate.url = "github:crolbar/ristate";
+    sink.url = "github:crolbar/sink";
 
     nvim_conf = {
       url = "git+file:./home/editors/neovim/nvim";
