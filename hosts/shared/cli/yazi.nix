@@ -34,7 +34,7 @@
         opener = {
           view = [
             {
-              run = ''${lib.getExe pkgs.feh} "$0"'';
+              run = ''${lib.getExe pkgs.feh} "$1"'';
               block = false;
               orphan = true;
               desc = "View";
@@ -42,7 +42,7 @@
           ];
           edit_img = [
             {
-              run = ''${lib.getExe pkgs.gimp} "$0"'';
+              run = ''${lib.getExe pkgs.gimp} "$1"'';
               block = false;
               orphan = true;
               desc = "Edit";
@@ -50,13 +50,13 @@
           ];
           set_as_wall = [
             {
-              run = ''${lib.getExe pkgs.awww} img "$0"'';
+              run = ''${lib.getExe pkgs.awww} img "$1"'';
               desc = "SetAsWall";
             }
           ];
           set_as_wall_fit = [
             {
-              run = ''${lib.getExe pkgs.awww} img "$0" --resize fit'';
+              run = ''${lib.getExe pkgs.awww} img "$1" --resize fit'';
               desc = "SetAsWallFit";
             }
           ];

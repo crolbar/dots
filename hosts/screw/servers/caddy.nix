@@ -50,9 +50,9 @@ in {
       fs.extraConfig = ''
         tls internal
         root /var/www
+        header Access-Control-Allow-Origin http://localhost:4321
 
         handle /api/* {
-          header Access-Control-Allow-Origin http://localhost:4321
           rewrite * /backend.php
           php_fastcgi unix/${config.services.phpfpm.pools.freshrss.socket}
         }

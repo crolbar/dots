@@ -34,5 +34,7 @@
     # kicad
     blueman
     eww
+
+    kitty
   ];
 }
