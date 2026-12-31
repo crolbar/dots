@@ -57,18 +57,14 @@
 
   crolchy = [
     ./cli
+    ./gui/term_emulators/foot.nix
     ./editors
     ./misc/agenix.nix
-    ./misc/mpd.nix
-
     ./cli/zzz/dapu.nix
     ../overlays.nix
     ./dev/nix.nix
     ./gui/zathura.nix
-
-    # ./wm/niri
     ./gui/spotify.nix
-    ./gui/browsers/zen-browser.nix
   ];
 
   win = [
