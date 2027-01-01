@@ -12,7 +12,7 @@
       adblock
       groupSession
       songStats
-      betterGenres
+      #betterGenres
       popupLyrics
       fullScreen
     ];

@@ -160,38 +160,6 @@ differences, like action or key names.
 │   │   │   └── default.nix
 │   │   ├── neovim
 │   │   │   ├── nvim
-│   │   │   │   ├── lua
-│   │   │   │   │   ├── lib
-│   │   │   │   │   │   └── nivm_tree_git_open.lua
-│   │   │   │   │   ├── plugins
-│   │   │   │   │   │   ├── brrr.lua
-│   │   │   │   │   │   ├── cmp.lua
-│   │   │   │   │   │   ├── colorizer.lua
-│   │   │   │   │   │   ├── comment.lua
-│   │   │   │   │   │   ├── conform.lua
-│   │   │   │   │   │   ├── discord.lua
-│   │   │   │   │   │   ├── dressing.lua
-│   │   │   │   │   │   ├── feline.lua
-│   │   │   │   │   │   ├── gitsigns.lua
-│   │   │   │   │   │   ├── harpoon.lua
-│   │   │   │   │   │   ├── ibl.lua
-│   │   │   │   │   │   ├── init.lua
-│   │   │   │   │   │   ├── lsp.lua
-│   │   │   │   │   │   ├── markdown_preview.lua
-│   │   │   │   │   │   ├── noice.lua
-│   │   │   │   │   │   ├── nvimtree.lua
-│   │   │   │   │   │   ├── oil.lua
-│   │   │   │   │   │   ├── telescope.lua
-│   │   │   │   │   │   ├── term.lua
-│   │   │   │   │   │   ├── theme.lua
-│   │   │   │   │   │   ├── treesitter.lua
-│   │   │   │   │   │   └── zen.lua
-│   │   │   │   │   ├── binds.lua
-│   │   │   │   │   ├── init_lazy.lua
-│   │   │   │   │   └── set.lua
-│   │   │   │   ├── init.lua
-│   │   │   │   ├── lazy-lock.json
-│   │   │   │   └── LICENSE
 │   │   │   └── default.nix
 │   │   └── default.nix
 │   ├── gui
@@ -599,7 +567,7 @@ differences, like action or key names.
 ├── shell.nix
 └── TODO.md
 
-105 directories, 387 files
+102 directories, 358 files
 
 ```
 
