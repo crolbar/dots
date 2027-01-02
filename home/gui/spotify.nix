@@ -10,11 +10,8 @@
 
     enabledExtensions = with spicePkgs.extensions; [
       adblock
-      groupSession
-      songStats
-      #betterGenres
       popupLyrics
-      fullScreen
+      sortPlay
     ];
 
     enabledCustomApps = with spicePkgs.apps; [
